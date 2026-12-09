@@ -117,7 +117,7 @@ const translations: Record<Language, Record<string, string>> = {
 
     "exp.dmm.title": "Go Developer",
     "exp.dmm.company": "DMM.com",
-    "exp.dmm.date": "October 2023 - Present",
+    "exp.dmm.date": "October 2023 - November 2026",
     "exp.dmm.point1":
       "Experience in developing video distribution sites using Go.",
     "exp.dmm.point2":
@@ -148,6 +148,13 @@ const translations: Record<Language, Record<string, string>> = {
     "exp.yureate.point2":
       "Primarily engaged in contract development, while also developing in-house products",
     "exp.yureate.point3": "Handling all development-related work",
+
+    "exp.cyberagent.title": "Software Engineer",
+    "exp.cyberagent.company": "CyberAgent",
+    "exp.cyberagent.date": "December 2026 - Present",
+    "exp.cyberagent.point1":
+      "Developing features for a product that maximizes advertising effectiveness",
+    "exp.cyberagent.point2": "Development using Python and AWS",
   },
   ja: {
     // Navigation
@@ -241,7 +248,7 @@ const translations: Record<Language, Record<string, string>> = {
 
     "exp.dmm.title": "Goエンジニア",
     "exp.dmm.company": "合同会社DMM.com",
-    "exp.dmm.date": "2023年10月 - 現在",
+    "exp.dmm.date": "2023年10月 - 2026年11月",
     "exp.dmm.point1": "Goを使用した動画配信サイトの開発を担当",
     "exp.dmm.point2":
       "GraphQLとgRPCを使用したサーバー構築を担当し、実際のプロジェクトでRedis、Cloud Spanner、GCPを使用したデータベース操作を実装",
@@ -268,6 +275,12 @@ const translations: Record<Language, Record<string, string>> = {
     "exp.yureate.point1": "合同会社Yureateを創立",
     "exp.yureate.point2": "受託開発を主に、自社プロダクトの開発も行なっている",
     "exp.yureate.point3": "開発に関する業務は全て担当",
+
+    "exp.cyberagent.title": "ソフトウェアエンジニア",
+    "exp.cyberagent.company": "株式会社サイバーエージェント",
+    "exp.cyberagent.date": "2026年12月 - 現在",
+    "exp.cyberagent.point1": "広告効果を最大化するプロダクトの機能開発",
+    "exp.cyberagent.point2": "PythonとAWSを用いた開発",
   },
 };
 

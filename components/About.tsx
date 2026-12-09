@@ -17,6 +17,7 @@ interface Experience {
   companyKey: string;
   icon: string;
   iconBg: string;
+  iconContain?: boolean;
   dateKey: string;
   pointKeys: string[];
 }
@@ -78,6 +79,15 @@ const experiences: Experience[] = [
     dateKey: "exp.yureate.date",
     pointKeys: ["exp.yureate.point1", "exp.yureate.point2", "exp.yureate.point3"],
   },
+  {
+    titleKey: "exp.cyberagent.title",
+    companyKey: "exp.cyberagent.company",
+    icon: "/assets/company/cyberagent.png",
+    iconBg: "#FFFFFF",
+    iconContain: true,
+    dateKey: "exp.cyberagent.date",
+    pointKeys: ["exp.cyberagent.point1", "exp.cyberagent.point2"],
+  },
 ];
 
 const ExperienceCard = ({ experience }: { experience: Experience }) => {
@@ -98,7 +108,7 @@ const ExperienceCard = ({ experience }: { experience: Experience }) => {
             src={experience.icon}
             alt={t(experience.companyKey)}
             fill
-            className="object-cover"
+            className={experience.iconContain ? "object-contain p-2" : "object-cover"}
           />
         </div>
       }
